@@ -45,16 +45,16 @@
 | Medium | Entre semanal y mensual | 1 semana – 1 mes | 1 día – 1 semana | 16–30 % |
 | Low | Entre mensual y semestral | 1 – 6 meses | 1 semana – 1 mes | 46–60 % |
 
-*High, Medium y Low según el informe 2022; Elite según el informe 2021 (en 2022 el informe no tuvo cluster Elite).*
+*High, Medium y Low según el informe 2022; Elite según el informe 2019 (en 2022 el informe no tuvo cluster Elite).*
 
 ## 4. Detalle de los datos
 
 ### 4.1 Intentos de despliegue a producción
 
-| Fecha (UTC) | Commit en `main` | Run | Resultado |
+| Fecha (hora argentina) | Commit en `main` | Run | Resultado |
 |---|---|---|---|
-| 10/11/2026 21:55 | `359d3cd` (PR #13 development → main) | [42909490370](https://github.com/eltucuu2/tienda-online-tpi/actions/runs/42909490370) | ✅ Desplegado, smoke test OK |
-| 12/12/2026 14:51 | `8a41153` (PR #31 development → main) | [48987613475](https://github.com/eltucuu2/tienda-online-tpi/actions/runs/48987613475) | ❌ Falla en el paso *Desplegar en Azure App Service* (test y build en verde) |
+| 10/11/2026 18:55 | `359d3cd` (PR #13 development → main) | [42909490370](https://github.com/eltucuu2/tienda-online-tpi/actions/runs/42909490370) | ✅ Desplegado, smoke test OK |
+| 12/12/2026 11:51 | `8a41153` (PR #31 development → main) | [48987613475](https://github.com/eltucuu2/tienda-online-tpi/actions/runs/48987613475) | ❌ Falla en el paso *Desplegar en Azure App Service* (test y build en verde) |
 
 Antes del 10/11 hubo intentos de despliegue desde `feature/ci-cd` (22–23/10) con un workflow previo que nunca llegó a verde y fue reemplazado. No se cuentan como despliegues a producción.
 
@@ -62,15 +62,15 @@ Antes del 10/11 hubo intentos de despliegue desde `feature/ci-cd` (22–23/10) c
 
 | PR | Rama | Primer commit | Desplegado | Lead time |
 |---|---|---|---|---|
-| #1 | feature/dockerizar-api | 22/10 12:52 | 10/11 21:55 | 19,3 días |
-| #4 | feature/variables-entorno | 22/10 20:09 | 10/11 21:55 | 18,9 días |
-| #5 | feature/optimizar-dockerfile | 25/10 16:13 | 10/11 21:55 | 16,1 días |
-| #7 | feature/workflow-ci-cd | 25/10 16:49 | 10/11 21:55 | 16,1 días |
-| #8 | feature/etapas-pipeline | 25/10 16:55 | 10/11 21:55 | 16,1 días |
-| #9 | feature/despliegue-azure | 25/10 22:23 | 10/11 21:55 | 15,9 días |
-| #10 | fix/smoke-test | 26/10 17:38 | 10/11 21:55 | 15,1 días |
-| #11 | fix/reintentos-sql | 26/10 14:06 | 10/11 21:55 | 15,2 días |
-| #12 | feature/swagger-azure | 26/10 17:17 | 10/11 21:55 | 15,1 días |
+| #1 | feature/dockerizar-api | 22/10 12:52 | 10/11 18:55 | 19,3 días |
+| #4 | feature/variables-entorno | 22/10 20:09 | 10/11 18:55 | 18,9 días |
+| #5 | feature/optimizar-dockerfile | 25/10 16:13 | 10/11 18:55 | 16,1 días |
+| #7 | feature/workflow-ci-cd | 25/10 16:49 | 10/11 18:55 | 16,1 días |
+| #8 | feature/etapas-pipeline | 25/10 16:55 | 10/11 18:55 | 16,1 días |
+| #9 | feature/despliegue-azure | 25/10 22:23 | 10/11 18:55 | 15,9 días |
+| #10 | fix/smoke-test | 26/10 17:38 | 10/11 18:55 | 15,1 días |
+| #11 | fix/reintentos-sql | 26/10 14:06 | 10/11 18:55 | 15,2 días |
+| #12 | feature/swagger-azure | 26/10 17:17 | 10/11 18:55 | 15,1 días |
 | | | | **Mediana** | **16,1 días** |
 
 **Cambios mergeados que todavía no llegaron a producción:** 9 PRs. Seis de ellos (#14, #15, #16, #17, #22 y #25, las pruebas del TP4) esperan hace **27 a 32 días**. Si el despliegue del 12/12 hubiera salido bien, los 7 PRs que incluía (#14 a #30) habrían tenido un lead time **mediano de 31,7 días (Low)**, y la mediana global habría pasado a 17,5 días. La tendencia empeora: el lead time real del equipo está en el límite entre **Medium y Low**.
