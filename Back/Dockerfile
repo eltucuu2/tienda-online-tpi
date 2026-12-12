@@ -6,6 +6,8 @@ WORKDIR /src
 
 # Copiar solo los .csproj y restaurar: esta capa queda en caché mientras no cambien las dependencias
 COPY Dsw2025Tpi.sln .
+# Configuración común de compilación (analizadores): tiene que estar antes del restore
+COPY Directory.Build.props .
 COPY Dsw2025Tpi.Api/Dsw2025Tpi.Api.csproj Dsw2025Tpi.Api/
 COPY Dsw2025Tpi.Application/Dsw2025Tpi.Application.csproj Dsw2025Tpi.Application/
 COPY Dsw2025Tpi.Data/Dsw2025Tpi.Data.csproj Dsw2025Tpi.Data/
