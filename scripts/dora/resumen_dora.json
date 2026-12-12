@@ -1,0 +1,122 @@
+{
+  "periodo": {
+    "desde": "2026-11-10T00:00:00+00:00",
+    "hasta": "2026-12-12T16:30:00+00:00",
+    "semanas": 4.67
+  },
+  "deployment_frequency": {
+    "exitosos": 1,
+    "por_semana": 0.214,
+    "categoria": "Low (menos de una vez por mes)"
+  },
+  "change_failure_rate": {
+    "fallidos": 1,
+    "intentos": 2,
+    "porcentaje": 50.0,
+    "categoria": "Low (> 30%; 46-60% en 2022)"
+  },
+  "change_lead_time": {
+    "mediana_horas": 386.01,
+    "categoria": "Medium (1 semana - 1 mes)",
+    "prs": [
+      {
+        "pr": 1,
+        "rama": "feature/dockerizar-api",
+        "primer_commit": "2026-10-22T12:52:45-03:00",
+        "merge": "2026-10-22T16:41:46+00:00",
+        "deploy": "2026-11-10T21:55:45+00:00",
+        "horas": 462.05
+      },
+      {
+        "pr": 4,
+        "rama": "feature/variables-entorno",
+        "primer_commit": "2026-10-22T20:09:58-03:00",
+        "merge": "2026-10-22T23:12:17+00:00",
+        "deploy": "2026-11-10T21:55:45+00:00",
+        "horas": 454.76
+      },
+      {
+        "pr": 5,
+        "rama": "feature/optimizar-dockerfile",
+        "primer_commit": "2026-10-25T16:13:48-03:00",
+        "merge": "2026-10-26T03:56:37+00:00",
+        "deploy": "2026-11-10T21:55:45+00:00",
+        "horas": 386.7
+      },
+      {
+        "pr": 7,
+        "rama": "feature/workflow-ci-cd",
+        "primer_commit": "2026-10-25T16:49:22-03:00",
+        "merge": "2026-11-10T21:30:50+00:00",
+        "deploy": "2026-11-10T21:55:45+00:00",
+        "horas": 386.11
+      },
+      {
+        "pr": 8,
+        "rama": "feature/etapas-pipeline",
+        "primer_commit": "2026-10-25T16:55:03-03:00",
+        "merge": "2026-11-10T21:35:38+00:00",
+        "deploy": "2026-11-10T21:55:45+00:00",
+        "horas": 386.01
+      },
+      {
+        "pr": 9,
+        "rama": "feature/despliegue-azure",
+        "primer_commit": "2026-10-25T22:23:32-03:00",
+        "merge": "2026-11-10T21:41:53+00:00",
+        "deploy": "2026-11-10T21:55:45+00:00",
+        "horas": 380.54
+      },
+      {
+        "pr": 10,
+        "rama": "fix/smoke-test",
+        "primer_commit": "2026-10-26T17:38:36-03:00",
+        "merge": "2026-11-10T21:44:05+00:00",
+        "deploy": "2026-11-10T21:55:45+00:00",
+        "horas": 361.29
+      },
+      {
+        "pr": 11,
+        "rama": "fix/reintentos-sql",
+        "primer_commit": "2026-10-26T14:06:12-03:00",
+        "merge": "2026-11-10T21:47:37+00:00",
+        "deploy": "2026-11-10T21:55:45+00:00",
+        "horas": 364.83
+      },
+      {
+        "pr": 12,
+        "rama": "feature/swagger-azure",
+        "primer_commit": "2026-10-26T17:17:11-03:00",
+        "merge": "2026-11-10T21:50:06+00:00",
+        "deploy": "2026-11-10T21:55:45+00:00",
+        "horas": 361.64
+      }
+    ],
+    "prs_sin_desplegar": 9
+  },
+  "mttr": {
+    "mediana_horas": 0.72,
+    "categoria": "Elite (< 1 hora)",
+    "episodios": [
+      {
+        "rama": "development",
+        "falla": "a5294fd",
+        "inicio": "2026-12-12T12:44:50+00:00",
+        "fin": "2026-12-12T13:28:08+00:00",
+        "arreglo": "8a66ee1",
+        "horas": 0.72,
+        "abierto": false
+      },
+      {
+        "rama": "main",
+        "falla": "8a41153",
+        "inicio": "2026-12-12T14:51:10+00:00",
+        "fin": null,
+        "arreglo": null,
+        "horas": 1.65,
+        "abierto": true
+      }
+    ],
+    "mediana_ramas_pr_horas": 2.42
+  }
+}

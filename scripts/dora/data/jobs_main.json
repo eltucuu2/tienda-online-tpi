@@ -1,0 +1,218 @@
+{
+ "42909490370": [
+  {
+   "name": "build",
+   "conclusion": "success",
+   "started_at": "2026-11-10T21:54:15Z",
+   "completed_at": "2026-11-10T21:55:17Z",
+   "steps": [
+    {
+     "name": "Set up job",
+     "conclusion": "success"
+    },
+    {
+     "name": "Obtener el código",
+     "conclusion": "success"
+    },
+    {
+     "name": "Información de la ejecución",
+     "conclusion": "success"
+    },
+    {
+     "name": "Configurar .NET SDK",
+     "conclusion": "success"
+    },
+    {
+     "name": "Restaurar dependencias (dotnet restore)",
+     "conclusion": "success"
+    },
+    {
+     "name": "Compilar la solución (dotnet build)",
+     "conclusion": "success"
+    },
+    {
+     "name": "Construir la imagen Docker",
+     "conclusion": "success"
+    },
+    {
+     "name": "Publicar la API (dotnet publish)",
+     "conclusion": "success"
+    },
+    {
+     "name": "Guardar el artefacto compilado",
+     "conclusion": "success"
+    },
+    {
+     "name": "Post Configurar .NET SDK",
+     "conclusion": "success"
+    },
+    {
+     "name": "Post Obtener el código",
+     "conclusion": "success"
+    },
+    {
+     "name": "Complete job",
+     "conclusion": "success"
+    }
+   ]
+  },
+  {
+   "name": "deploy",
+   "conclusion": "success",
+   "started_at": "2026-11-10T21:55:21Z",
+   "completed_at": "2026-11-10T21:55:45Z",
+   "steps": [
+    {
+     "name": "Set up job",
+     "conclusion": "success"
+    },
+    {
+     "name": "Descargar el artefacto compilado",
+     "conclusion": "success"
+    },
+    {
+     "name": "Desplegar en Azure App Service",
+     "conclusion": "success"
+    },
+    {
+     "name": "Verificar la API desplegada (smoke test)",
+     "conclusion": "success"
+    },
+    {
+     "name": "Complete job",
+     "conclusion": "success"
+    }
+   ]
+  }
+ ],
+ "48987613475": [
+  {
+   "name": "test",
+   "conclusion": "success",
+   "started_at": "2026-12-12T14:49:01Z",
+   "completed_at": "2026-12-12T14:49:49Z",
+   "steps": [
+    {
+     "name": "Set up job",
+     "conclusion": "success"
+    },
+    {
+     "name": "Obtener el código",
+     "conclusion": "success"
+    },
+    {
+     "name": "Configurar .NET SDK",
+     "conclusion": "success"
+    },
+    {
+     "name": "Restaurar dependencias para testing",
+     "conclusion": "success"
+    },
+    {
+     "name": "Compilar solución para testing",
+     "conclusion": "success"
+    },
+    {
+     "name": "Ejecutar pruebas automatizadas (dotnet test)",
+     "conclusion": "success"
+    },
+    {
+     "name": "Post Configurar .NET SDK",
+     "conclusion": "success"
+    },
+    {
+     "name": "Post Obtener el código",
+     "conclusion": "success"
+    },
+    {
+     "name": "Complete job",
+     "conclusion": "success"
+    }
+   ]
+  },
+  {
+   "name": "build",
+   "conclusion": "success",
+   "started_at": "2026-12-12T14:49:52Z",
+   "completed_at": "2026-12-12T14:50:59Z",
+   "steps": [
+    {
+     "name": "Set up job",
+     "conclusion": "success"
+    },
+    {
+     "name": "Obtener el código",
+     "conclusion": "success"
+    },
+    {
+     "name": "Información de la ejecución",
+     "conclusion": "success"
+    },
+    {
+     "name": "Configurar .NET SDK",
+     "conclusion": "success"
+    },
+    {
+     "name": "Restaurar dependencias (dotnet restore)",
+     "conclusion": "success"
+    },
+    {
+     "name": "Compilar la solución (dotnet build)",
+     "conclusion": "success"
+    },
+    {
+     "name": "Construir la imagen Docker",
+     "conclusion": "success"
+    },
+    {
+     "name": "Publicar la API (dotnet publish)",
+     "conclusion": "success"
+    },
+    {
+     "name": "Guardar el artefacto compilado",
+     "conclusion": "success"
+    },
+    {
+     "name": "Post Configurar .NET SDK",
+     "conclusion": "success"
+    },
+    {
+     "name": "Post Obtener el código",
+     "conclusion": "success"
+    },
+    {
+     "name": "Complete job",
+     "conclusion": "success"
+    }
+   ]
+  },
+  {
+   "name": "deploy",
+   "conclusion": "failure",
+   "started_at": "2026-12-12T14:51:02Z",
+   "completed_at": "2026-12-12T14:51:09Z",
+   "steps": [
+    {
+     "name": "Set up job",
+     "conclusion": "success"
+    },
+    {
+     "name": "Descargar el artefacto compilado",
+     "conclusion": "success"
+    },
+    {
+     "name": "Desplegar en Azure App Service",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Verificar la API desplegada (smoke test)",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "Complete job",
+     "conclusion": "success"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,648 @@
+[
+ {
+  "number": 34,
+  "title": "ci: aplica analizadores Roslyn y Roslynator a todo el backend",
+  "state": "closed",
+  "user": {
+   "login": "GabrielBurieque"
+  },
+  "head": {
+   "ref": "ci/analizadores-roslyn"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-12-12T15:15:55Z",
+  "merged_at": "2026-12-12T15:34:32Z",
+  "closed_at": "2026-12-12T15:34:32Z",
+  "merge_commit_sha": "fc7ba07682684091e150aa1a3b1225b35bc6793f",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/34"
+ },
+ {
+  "number": 33,
+  "title": "Main",
+  "state": "closed",
+  "user": {
+   "login": "eltucuu2"
+  },
+  "head": {
+   "ref": "main"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-12-12T14:49:41Z",
+  "merged_at": null,
+  "closed_at": "2026-12-12T14:50:19Z",
+  "merge_commit_sha": "e7f3dbf68b17b2bcffbc74958d6b0bdec365d5dc",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/33"
+ },
+ {
+  "number": 32,
+  "title": "ci: agrega análisis de SonarCloud con cobertura OpenCover",
+  "state": "closed",
+  "user": {
+   "login": "GabrielBurieque"
+  },
+  "head": {
+   "ref": "ci/sonarcloud"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-12-12T13:33:13Z",
+  "merged_at": "2026-12-12T14:50:43Z",
+  "closed_at": "2026-12-12T14:50:43Z",
+  "merge_commit_sha": "bd708036b1c2e7d20e2c9ef649f1fe24548db4d7",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/32"
+ },
+ {
+  "number": 31,
+  "title": "release: integra development en main ",
+  "state": "closed",
+  "user": {
+   "login": "GabrielBurieque"
+  },
+  "head": {
+   "ref": "development"
+  },
+  "base": {
+   "ref": "main"
+  },
+  "created_at": "2026-12-12T13:20:26Z",
+  "merged_at": "2026-12-12T14:48:54Z",
+  "closed_at": "2026-12-12T14:48:54Z",
+  "merge_commit_sha": "8a41153a93a4817288aa137280ede20bf5fbf74f",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/31"
+ },
+ {
+  "number": 30,
+  "title": "fix: usar UTC-3 cuando el sistema no tiene datos de zona horaria",
+  "state": "closed",
+  "user": {
+   "login": "GabrielBurieque"
+  },
+  "head": {
+   "ref": "fix/zona-horaria"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-12-12T13:19:00Z",
+  "merged_at": "2026-12-12T13:28:06Z",
+  "closed_at": "2026-12-12T13:28:06Z",
+  "merge_commit_sha": "8a66ee16a755ba321f083ce1d5e36b2316952cf0",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/30"
+ },
+ {
+  "number": 29,
+  "title": "test(e2e): flujo automatizado en Postman/Newman",
+  "state": "open",
+  "user": {
+   "login": "FabrizioLegui04"
+  },
+  "head": {
+   "ref": "test/e2e-flujo-ordenes"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-11-22T20:28:14Z",
+  "merged_at": null,
+  "closed_at": null,
+  "merge_commit_sha": "3048d5633f9a8aba6c5ebc447c201db3fcf61e59",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/29"
+ },
+ {
+  "number": 28,
+  "title": "Caso de fallo",
+  "state": "open",
+  "user": {
+   "login": "eltucuu2"
+  },
+  "head": {
+   "ref": "test/configuracion-pruebas"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-11-16T19:24:35Z",
+  "merged_at": null,
+  "closed_at": null,
+  "merge_commit_sha": null,
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/28"
+ },
+ {
+  "number": 27,
+  "title": "Caso de fallo para ProductsManagementServiceTests",
+  "state": "closed",
+  "user": {
+   "login": "eltucuu2"
+  },
+  "head": {
+   "ref": "test/configuracion-pruebas"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-11-16T19:09:41Z",
+  "merged_at": null,
+  "closed_at": "2026-11-16T19:19:51Z",
+  "merge_commit_sha": null,
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/27"
+ },
+ {
+  "number": 26,
+  "title": "test(e2e): flujo automatizado en Postman/Newman",
+  "state": "closed",
+  "user": {
+   "login": "FabrizioLegui04"
+  },
+  "head": {
+   "ref": "test/e2e-flujo-ordenes"
+  },
+  "base": {
+   "ref": "main"
+  },
+  "created_at": "2026-11-16T05:09:44Z",
+  "merged_at": null,
+  "closed_at": "2026-11-16T19:28:41Z",
+  "merge_commit_sha": "73b0544b3ada1b75ea432cf1326caf90c6da9f5e",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/26"
+ },
+ {
+  "number": 25,
+  "title": "Configuracion GithubActions",
+  "state": "closed",
+  "user": {
+   "login": "MauroUTN"
+  },
+  "head": {
+   "ref": "test/ci-bloqueo-deploy"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-11-16T01:50:09Z",
+  "merged_at": "2026-12-12T12:43:55Z",
+  "closed_at": "2026-12-12T12:43:55Z",
+  "merge_commit_sha": "a5294fdf0559901c1ca4657388060d4bf19658a3",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/25"
+ },
+ {
+  "number": 24,
+  "title": "Test/validar pr main",
+  "state": "closed",
+  "user": {
+   "login": "GabrielBurieque"
+  },
+  "head": {
+   "ref": "test/validar-pr-main"
+  },
+  "base": {
+   "ref": "main"
+  },
+  "created_at": "2026-11-16T01:18:08Z",
+  "merged_at": null,
+  "closed_at": "2026-11-16T01:18:52Z",
+  "merge_commit_sha": "fca0d12bbca9e8df9414271672ddff3f740a3540",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/24"
+ },
+ {
+  "number": 23,
+  "title": "Configuracion GithubActions",
+  "state": "closed",
+  "user": {
+   "login": "MauroUTN"
+  },
+  "head": {
+   "ref": "test/ci-bloqueo-deploy"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-11-16T01:16:06Z",
+  "merged_at": null,
+  "closed_at": "2026-11-16T01:41:21Z",
+  "merge_commit_sha": "681d8dec7144b6d2cdc223d18aba883844609ff3",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/23"
+ },
+ {
+  "number": 22,
+  "title": "ci: validar que los PR a main provengan solo de development",
+  "state": "closed",
+  "user": {
+   "login": "GabrielBurieque"
+  },
+  "head": {
+   "ref": "test/validar-pr-main"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-11-16T01:11:42Z",
+  "merged_at": "2026-11-16T01:14:47Z",
+  "closed_at": "2026-11-16T01:14:47Z",
+  "merge_commit_sha": "738dd47ce211afaf5de174223ec5fde7a76e2b4d",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/22"
+ },
+ {
+  "number": 21,
+  "title": "Configuracion GithubActions",
+  "state": "closed",
+  "user": {
+   "login": "MauroUTN"
+  },
+  "head": {
+   "ref": "test/ci-bloqueo-deploy"
+  },
+  "base": {
+   "ref": "main"
+  },
+  "created_at": "2026-11-16T00:49:47Z",
+  "merged_at": null,
+  "closed_at": "2026-11-16T01:41:05Z",
+  "merge_commit_sha": "42b0a8107a805ea05adbee11d99adb4cca415e74",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/21"
+ },
+ {
+  "number": 20,
+  "title": "Configuracion GithubActions",
+  "state": "closed",
+  "user": {
+   "login": "MauroUTN"
+  },
+  "head": {
+   "ref": "test/ci-bloqueo-deploy"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-11-15T22:53:25Z",
+  "merged_at": null,
+  "closed_at": "2026-11-15T22:55:45Z",
+  "merge_commit_sha": "7cfbc8e331dad4d5e60a36ee48ba45485eb7e4f6",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/20"
+ },
+ {
+  "number": 19,
+  "title": "Configuracion GithubActions",
+  "state": "closed",
+  "user": {
+   "login": "MauroUTN"
+  },
+  "head": {
+   "ref": "test/ci-bloqueo-deploy"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-11-15T22:44:41Z",
+  "merged_at": null,
+  "closed_at": "2026-11-15T22:52:08Z",
+  "merge_commit_sha": "bc3d57248a3acb2db1892899670b44e98d93b2c5",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/19"
+ },
+ {
+  "number": 18,
+  "title": "Configuracion de bloqueo Github Actions",
+  "state": "closed",
+  "user": {
+   "login": "MauroUTN"
+  },
+  "head": {
+   "ref": "test/ci-bloqueo-deploy"
+  },
+  "base": {
+   "ref": "main"
+  },
+  "created_at": "2026-11-15T22:24:15Z",
+  "merged_at": null,
+  "closed_at": "2026-11-15T22:25:31Z",
+  "merge_commit_sha": "57aa246c32f2e18ca02bb557ca07f1f743c52faa",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/18"
+ },
+ {
+  "number": 17,
+  "title": "refactorización de unit tests (20/20), corrección de paginación y alineación de excepciones HTTP 400",
+  "state": "closed",
+  "user": {
+   "login": "eltucuu2"
+  },
+  "head": {
+   "ref": "test/configuracion-pruebas"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-11-10T23:01:28Z",
+  "merged_at": "2026-11-11T19:32:03Z",
+  "closed_at": "2026-11-11T19:32:03Z",
+  "merge_commit_sha": "aee098ecdab8c1d439bdb57c295448428162d942",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/17"
+ },
+ {
+  "number": 16,
+  "title": "test: pruebas de integracion de listado de productos",
+  "state": "closed",
+  "user": {
+   "login": "GabrielBurieque"
+  },
+  "head": {
+   "ref": "test/ti-listado-productos"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-11-10T22:06:38Z",
+  "merged_at": "2026-11-10T22:08:08Z",
+  "closed_at": "2026-11-10T22:08:08Z",
+  "merge_commit_sha": "eb13bac44e8a5bf1748f2aac4b8de021b7390e75",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/16"
+ },
+ {
+  "number": 15,
+  "title": "test: pruebas de integracion de creacion de ordenes",
+  "state": "closed",
+  "user": {
+   "login": "GabrielBurieque"
+  },
+  "head": {
+   "ref": "test/ti-creacion-ordenes"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-11-10T22:04:07Z",
+  "merged_at": "2026-11-10T22:06:01Z",
+  "closed_at": "2026-11-10T22:06:01Z",
+  "merge_commit_sha": "672a50bea802554d4a26a46c8feeb32ad7cf5572",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/15"
+ },
+ {
+  "number": 14,
+  "title": "test: pruebas de integración de creación de productos",
+  "state": "closed",
+  "user": {
+   "login": "GabrielBurieque"
+  },
+  "head": {
+   "ref": "test/ti-creacion-productos"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-11-10T22:01:38Z",
+  "merged_at": "2026-11-10T22:03:08Z",
+  "closed_at": "2026-11-10T22:03:08Z",
+  "merge_commit_sha": "cc82bafb898dab2c64caccc60bb66b3f39d6caf6",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/14"
+ },
+ {
+  "number": 13,
+  "title": "Release: pipeline CI/CD, despliegue en Azure y Swagger",
+  "state": "closed",
+  "user": {
+   "login": "GabrielBurieque"
+  },
+  "head": {
+   "ref": "development"
+  },
+  "base": {
+   "ref": "main"
+  },
+  "created_at": "2026-11-10T21:50:54Z",
+  "merged_at": "2026-11-10T21:54:09Z",
+  "closed_at": "2026-11-10T21:54:09Z",
+  "merge_commit_sha": "359d3cd3e4b9715e4fd8dc3037dcbf9894dbc057",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/13"
+ },
+ {
+  "number": 12,
+  "title": "Habilitar Swagger en todos los entornos",
+  "state": "closed",
+  "user": {
+   "login": "GabrielBurieque"
+  },
+  "head": {
+   "ref": "feature/swagger-azure"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-11-10T21:47:52Z",
+  "merged_at": "2026-11-10T21:50:06Z",
+  "closed_at": "2026-11-10T21:50:06Z",
+  "merge_commit_sha": "db7279cf45ba2d8ab531771cd4f483698e474546",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/12"
+ },
+ {
+  "number": 11,
+  "title": "Fix: reintentos en la conexión a SQL Server",
+  "state": "closed",
+  "user": {
+   "login": "GabrielBurieque"
+  },
+  "head": {
+   "ref": "fix/reintentos-sql"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-11-10T21:45:17Z",
+  "merged_at": "2026-11-10T21:47:37Z",
+  "closed_at": "2026-11-10T21:47:37Z",
+  "merge_commit_sha": "972d9ec9b09916582e59c9b78e87d87e3b769920",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/11"
+ },
+ {
+  "number": 10,
+  "title": "Fix: el smoke test no detectaba errores HTTP",
+  "state": "closed",
+  "user": {
+   "login": "GabrielBurieque"
+  },
+  "head": {
+   "ref": "fix/smoke-test"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-11-10T21:42:33Z",
+  "merged_at": "2026-11-10T21:44:05Z",
+  "closed_at": "2026-11-10T21:44:05Z",
+  "merge_commit_sha": "ba8fc324a50f89ed248bb64bc73c9a7e2fd69a34",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/10"
+ },
+ {
+  "number": 9,
+  "title": "Agregar despliegue automático a Azure App Service",
+  "state": "closed",
+  "user": {
+   "login": "GabrielBurieque"
+  },
+  "head": {
+   "ref": "feature/despliegue-azure"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-11-10T21:40:23Z",
+  "merged_at": "2026-11-10T21:41:53Z",
+  "closed_at": "2026-11-10T21:41:53Z",
+  "merge_commit_sha": "ae4fe2ee1b26efe079b4aac02693384a8c9a6cf2",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/9"
+ },
+ {
+  "number": 8,
+  "title": " Agregar restore, build, imagen Docker y publish al pipeline",
+  "state": "closed",
+  "user": {
+   "login": "GabrielBurieque"
+  },
+  "head": {
+   "ref": "feature/etapas-pipeline"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-11-10T21:33:45Z",
+  "merged_at": "2026-11-10T21:35:38Z",
+  "closed_at": "2026-11-10T21:35:38Z",
+  "merge_commit_sha": "a61e3298d4e15066c38c5c00a318b24d9efda426",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/8"
+ },
+ {
+  "number": 7,
+  "title": "Agregar workflow de GitHub Actions con disparadores",
+  "state": "closed",
+  "user": {
+   "login": "GabrielBurieque"
+  },
+  "head": {
+   "ref": "feature/workflow-ci-cd"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-11-10T21:27:45Z",
+  "merged_at": "2026-11-10T21:30:50Z",
+  "closed_at": "2026-11-10T21:30:50Z",
+  "merge_commit_sha": "950abcc06a99519913c437d3ff9ad0386dc140ed",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/7"
+ },
+ {
+  "number": 6,
+  "title": "Alinear development con main",
+  "state": "closed",
+  "user": {
+   "login": "GabrielBurieque"
+  },
+  "head": {
+   "ref": "main"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-11-10T21:15:39Z",
+  "merged_at": "2026-11-10T21:16:05Z",
+  "closed_at": "2026-11-10T21:16:05Z",
+  "merge_commit_sha": "7ca33502c831d1f73b2a29acffdbf00ed292440a",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/6"
+ },
+ {
+  "number": 5,
+  "title": "Feature/optimizar dockerfile",
+  "state": "closed",
+  "user": {
+   "login": "GabrielBurieque"
+  },
+  "head": {
+   "ref": "feature/optimizar-dockerfile"
+  },
+  "base": {
+   "ref": "main"
+  },
+  "created_at": "2026-10-26T03:56:18Z",
+  "merged_at": "2026-10-26T03:56:37Z",
+  "closed_at": "2026-10-26T03:56:37Z",
+  "merge_commit_sha": "85cb2f3c7b697c1b5444812eda9f99b42497d2c7",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/5"
+ },
+ {
+  "number": 4,
+  "title": "chore: cierre de tarjeta de inyeccion de variables de entorno",
+  "state": "closed",
+  "user": {
+   "login": "MauroUTN"
+  },
+  "head": {
+   "ref": "feature/variables-entorno"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-10-22T23:10:21Z",
+  "merged_at": "2026-10-22T23:12:17Z",
+  "closed_at": "2026-10-22T23:12:17Z",
+  "merge_commit_sha": "589e1fe348b4331f2a032474afc6eb7bb3738316",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/4"
+ },
+ {
+  "number": 3,
+  "title": "Tarjeta etapas del pipeline",
+  "state": "closed",
+  "user": {
+   "login": "MauroUTN"
+  },
+  "head": {
+   "ref": "feature/ci-cd"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-10-22T22:54:02Z",
+  "merged_at": null,
+  "closed_at": "2026-10-23T01:59:47Z",
+  "merge_commit_sha": "e22096153cb88eb7d9f35dd7ddb6b710abda86be",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/3"
+ },
+ {
+  "number": 2,
+  "title": "Habilitacion del swagger",
+  "state": "closed",
+  "user": {
+   "login": "FabrizioLegui04"
+  },
+  "head": {
+   "ref": "feature/ci-cd"
+  },
+  "base": {
+   "ref": "main"
+  },
+  "created_at": "2026-10-22T21:43:11Z",
+  "merged_at": null,
+  "closed_at": "2026-10-23T01:27:12Z",
+  "merge_commit_sha": "53510ecc7c817a37abd5a0c4fae6ad296d814fb6",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/2"
+ },
+ {
+  "number": 1,
+  "title": "Implementar mejoras y dockerizar la API",
+  "state": "closed",
+  "user": {
+   "login": "eltucuu2"
+  },
+  "head": {
+   "ref": "feature/dockerizar-api"
+  },
+  "base": {
+   "ref": "development"
+  },
+  "created_at": "2026-10-22T15:53:22Z",
+  "merged_at": "2026-10-22T16:41:46Z",
+  "closed_at": "2026-10-22T16:41:46Z",
+  "merge_commit_sha": "41782d86391a7d2dd993e8985956b35c5c461762",
+  "html_url": "https://github.com/eltucuu2/tienda-online-tpi/pull/1"
+ }
+]
